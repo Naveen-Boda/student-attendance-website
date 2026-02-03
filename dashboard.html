@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://unpkg.com/html5-qrcode"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+<body>
+<nav>
+<h3 id="welcome"></h3>
+<button onclick="logout()">Logout</button>
+</nav>
+
+
+<!-- Admin / Faculty -->
+<div id="generator" class="card hidden">
+<h3>📌 Generate QR Code</h3>
+<input type="text" id="subject" placeholder="Subject Name" />
+<button onclick="generateQR()">Generate</button>
+<div id="qrcode"></div>
+</div>
+
+
+<!-- Student -->
+<div id="scanner" class="card hidden">
+<h3>📷 Scan Attendance QR</h3>
+<div id="reader" style="width:300px"></div>
+</div>
+
+
+<script src="app.js"></script>
+<script src="qr.js"></script>
+</body>
+</html>
